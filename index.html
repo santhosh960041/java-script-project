@@ -1,0 +1,427 @@
+<html>
+   <head>
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="booking.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="email.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+       <!-- jQuery -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<!-- Toastr CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+
+<!-- Toastr JS -->
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+
+
+
+   </head>
+    <body>
+       
+        <section id="hero">
+            <div class="logo">
+            TAMIL TRAVELER</div>
+       
+    </div>
+        
+        <ul class="nav nav-pills">
+  <li class="nav-item">
+    <a class="nav-link" href="#">Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" id="aboutlink">about</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" id="destationlink">DESNIATION</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" id="packageLink">PACKAGE</a>
+      
+    </li>
+  </li>
+</ul>
+        <button id="nav-btn"> Contact us</button>
+         
+    </section>
+          <div class="background-element">
+  <div class="slideshow">
+    <div class="slide" style="background-image: url(bodyimg1.jpg);"></div>
+    <div class="slide" style="background-image: url(bodyimg2.jpg);"></div>
+    <div class="slide" style="background-image: url(bodyimg3.jpg);"></div>
+    <div class="slide" style="background-image: url(bodyimg4.jpg);"></div>
+    <div class="slide" style="background-image: url(body\ img.jpg);"></div>
+  </div>
+
+  <div class="text-wrapper">
+    <div class="body-text">try the new experiences</div>
+    <div class="body-text1">"Discover Your Dream Vacation"</div>
+    <button id="main-button">Contact us</button>
+  </div>
+  <!-- ✅ Load Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <!-- ✅ Initialize EmailJS -->
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      emailjs.init("K4XeeLwGC82hARhAo");
+      console.log("Initialized with key."); 
+    });
+  </script>
+
+
+<!-- ✅ Floating Email Icon -->
+<div id="email-float-button" onclick="showForm()">
+  <i class="material-icons">attach_email</i>
+</div>
+
+<!-- ✅ Contact Form Overlay -->
+<div id="form-overlay" style="display:none;">
+  <form id="contact-forms" onsubmit="return handleSubmit(event)">
+    <h1 class="email-title">Contact Us</h1>
+    <input name="name" id="messagename" placeholder="Your Name" required><br>
+    <span id="nameError" style="color:red;"></span><br>
+
+    <input name="email" type="email" id="messageemail" placeholder="Your Email" required><br>
+    <span id="emailError" style="color:red;"></span><br>
+
+    <input name="number" type="text" id="messagenumber" placeholder="Mobile Number" required><br>
+    <span id="phoneError" style="color:red;"></span><br><br>
+
+    <button type="submit">Send</button>
+    <button type="button" onclick="closeform()">Close</button>
+  </form>
+</div>
+
+
+
+</div>
+
+
+         <div class="aboutus" id="aboutSection">
+            
+                <h3>Discover our story</h3>
+                <h1>About Us</h1>   
+         </div>
+          <div class="main">
+            <div class="right-box">Explore the world, one destination at a time.
+Discover breathtaking places, unforgettable experiences, and expert travel guides with Explore. Whether you're planning your next vacation, looking for travel tips, or dreaming of exotic escapes, we've got everything you need to turn wanderlust into reality.
+   <img src="about image.jpg" alt="aboutimg"></div>
+        
+            </div>
+            <div class="DESNIATION" id="destinationSection">DESNIATION </div>
+              <div class="desniation-container">
+                <div class="card">
+                   <div onclick="location.href='mexico.html';" style="cursor: pointer;">
+                    <img src="Mexico.jpg" alt="Mexico">
+                    <h2>Mexico</h2>
+                    <div>
+  <p style="font-size: 1.2em; color: #f39c12; text-align: center;">⭐⭐⭐⭐⭐ (4.8)</p>
+  <p style="font-style: italic; color: #555; text-align: center;">
+    Sunlit shores and cities bright,  
+    Pyramids rise in golden light.  
+    Tacos, tunes, and tales unfold,  
+    In Mexico's heart, both young and old. 🌮🌞🎶
+  </p>
+  <p style="text-align: center;"><strong>Review:</strong> "Every day was a fiesta — rich in culture and flavor!"</p>
+</div></div>
+                </div>
+                <div class="card">
+                  <div onclick="location.href='combodia.html';" style="cursor: pointer;">
+                    <img src="Cambodia.jpg" alt="Cambodia">
+                    <h2>Cambodia</h2>
+                    <div>
+  
+  <p style="font-size: 1.2em; color: #f39c12; text-align: center;">⭐⭐⭐⭐⭐ (4.7)</p>
+  <p style="font-style: italic; color: #555; text-align: center;">
+    Ancient stones and temple skies,  
+    Where history sleeps and spirits rise.  
+    Angkor’s glory, jungle’s grace,  
+    Time stands still in this sacred place. 🛕🌿✨
+  </p>
+  <p style="text-align: center;"><strong>Review:</strong> "The temples took my breath away — deeply spiritual and stunning!"</p>
+</div></div>
+
+                </div>
+                <div class="card">
+                  <div onclick="location.href='us.html';" style="cursor: pointer;">
+                    <img src="us.jpg" alt="US">
+                    <h2>United States</h2>
+                    <div>
+  <p style="font-size: 1.2em; color: #f39c12; text-align: center;">⭐⭐⭐⭐⭐ (4.8)</p>
+  <p style="font-style: italic; color: #555;">
+    Skylines gleam and canyons roar,  
+    From city lights to ocean shore.  
+    A land of dreams, both wide and grand,  
+    Where freedom echoes across the land. 🇺🇸🌆🏞️
+  </p>
+  <p><strong>Review:</strong> "Incredible mix of nature and cities — unforgettable trip!"</p>
+</div></div>
+
+                </div>
+                <div class="card">
+                  <div onclick="location.href='italy.html';" style="cursor: pointer;">
+                    <img src="italy (2).jpg" alt="italy">
+                    <h2>Italy</h2>
+                    <div>
+  <p style="font-size: 1.2em; color: #f39c12; text-align: center;">⭐⭐⭐⭐⭐ (4.9)</p>
+  <p style="font-style: italic; color: #555; text-align: center;">
+    Cobblestone paths and Tuscan wine,  
+    Cathedrals tall and ruins divine.  
+    Art and romance in every street,  
+    Where past and present gracefully meet. 🍷🇮🇹🏛️
+  </p>
+  <p style="text-align: center;"><strong>Review:</strong> "A living museum — every moment felt like a masterpiece!"</p>
+</div></div>
+
+                </div>
+                <div class="card">
+                  <div onclick="location.href='spain.html';" style="cursor: pointer;">
+                    <img src="Spain.jpg" alt="sapin">
+                    <h2>sapin</h2>
+                    
+  <p style="font-size: 1.2em; color: #f39c12; text-align: center;">⭐⭐⭐⭐⭐ (4.8)</p>
+  <p style="font-style: italic; color: #555; text-align: center;">
+    Flamenco nights and sunlit seas,  
+    Castles crowned by olive trees.  
+    From Gaudí’s art to tapas delight,  
+    Spain enchants in golden light. 💃🌞🏰
+  </p>
+  <p style="text-align: center;"><strong>Review:</strong> "Every city had its rhythm — vibrant, passionate, unforgettable!"</p>
+</div>
+
+                </div>
+                <div class="card">
+                   <div onclick="location.href='vietnam.html';" style="cursor: pointer;">
+                    <img src="Vietnam.jpg" alt="Vietnam">
+                    <h2>Vietnam</h2>
+                
+
+
+  <p style="font-size: 1.2em; color: #f39c12; text-align: center;">⭐⭐⭐⭐⭐ (4.7)</p>
+  <p style="font-style: italic; color: #555; text-align: center;">
+    Rivers weave through emerald lands,  
+    Lanterns glow on ancient strands.  
+    Pho and spice, a vibrant scene,  
+    A journey rich and evergreen. 🌾🏮🍜
+  </p>
+  <p style="text-align: center;"><strong>Review:</strong> "A feast for the senses — history, nature, and flavors combined!"</p>
+</div></div>
+
+                </div>
+            </div>
+            <div class="DESNIATION" id="packageSection">PACKAGE </div>
+            <div class="desniation-container">
+                <div class="card">
+                    <img src="Singapore.jpg" alt="Singapore">
+                    <div>
+  <h2>Singapore Delight</h2>
+  <p><strong>Duration:</strong> 5 Nights / 6 Days</p>
+  <p><strong>Starting Price:</strong> ₹89,999</p>
+  <p><strong>Features:</strong></p>
+  <ul>
+    <li>Indian meals</li>
+    <li>3-star & 4-star hotel stays</li>
+    <li>Guided city tour of Singapore</li>
+    <li>Sentosa Island visit</li>
+    <li>Universal Studios ticket</li>
+    <li>Airport transfers</li>
+  </ul>
+</div>
+
+                     <button class="booknow">Book Now</button>
+                </div>
+                <div class="card">
+                    <img src="Sri Lanka.jpg" alt="sri Lanka">
+                   <div>
+  <h2>Cambodia Explorer</h2>
+  <p><strong>Duration:</strong> 6 Nights / 7 Days</p>
+  <p><strong>Starting Price:</strong> ₹74,500</p>
+  <p><strong>Features:</strong></p>
+  <ul>
+    <li>Indian and local meals</li>
+    <li>Comfortable 3-star & 4-star hotel stays</li>
+    <li>Angkor Wat guided tour</li>
+    <li>Visit to Phnom Penh & Siem Reap</li>
+    <li>Local cultural experiences</li>
+    <li>Airport transfers and internal transport</li>
+  </ul>
+</div>
+
+                     <button class="booknow">Book Now</button>
+                </div>
+                <div class="card">
+                    <img src="Norway.jpg" alt="Norway">
+                    <div>
+  <h2>Norway  Adventure</h2>
+  <p><strong>Duration:</strong> 7 Nights / 8 Days</p>
+  <p><strong>Starting Price:</strong> ₹1,45,000</p>
+  <p><strong>Features:</strong></p>
+  <ul>
+    <li>Indian and local meals included</li>
+    <li>Premium 4-star hotel accommodations</li>
+    <li>Guided tours of Oslo, Bergen, and Flam</li>
+    <li>Scenic train ride on the Flåm Railway</li>
+    <li>Airport transfers and internal transport</li>
+  </ul>
+</div>
+
+                     <button class="booknow">Book Now</button>
+                </div>
+                <div class="card">
+                    <img src="Denmark.jpg" alt="Denmark">
+   <div >
+  <h2>Discover Denmark</h2>
+  <p><strong>Duration:</strong> 6 Nights / 7 Days</p>
+  <p><strong>Starting Price:</strong> ₹1,35,000</p>
+  <p><strong>Features:</strong></p>
+  <ul>
+    <li>Indian and continental meals</li>
+    <li>4-star hotel accommodations</li>
+    <li>Guided tours of Copenhagen and Aarhus</li>
+    <li>Visit to Tivoli Gardens, Nyhavn, and The Little Mermaid</li>
+    <li>Day trip to castles and Viking sites</li>
+    <li>Airport transfers and intercity transport</li>
+  </ul>
+</div>
+
+
+                    <button class="booknow">Book Now</button>
+                </div>
+                <div class="card">
+                    <img src="France.jpg" alt="France">
+                    <div>
+  <h2>Fascinating France</h2>
+  <p><strong>Duration:</strong> 7 Nights / 8 Days</p>
+  <p><strong>Starting Price:</strong> ₹1,55,000</p>
+  <p><strong>Features:</strong></p>
+  <ul>
+    <li>Indian and French meals</li>
+    <li>4-star hotel stays in Paris, Nice, and Lyon</li>
+    <li>Guided tours of Eiffel Tower, Louvre, and French Riviera</li>
+    <li>Seine River Cruise and Montmartre exploration</li>
+    <li>High-speed train travel within France</li>
+    <li>Airport transfers and on-tour assistance</li>
+  </ul>
+</div>
+
+                     <button class="booknow">Book Now</button> 
+                </div>
+                <div class="card">
+                    <img src="Iceland.jpg" alt="Iceland">
+                    <div>
+  <h2>Iceland Northern Lights Escape</h2>
+  <p><strong>Duration:</strong> 6 Nights / 7 Days</p>
+  <p><strong>Starting Price:</strong> ₹1,85,000</p>
+  <p><strong>Features:</strong></p>
+  <ul>
+    <li>Indian and local meals</li>
+    <li>4-star hotel stays in Reykjavik and surrounding regions</li>
+    <li>Guided tours of Golden Circle and South Coast</li>
+    <li>Opportunity to witness the Northern Lights</li>
+    <li>Blue Lagoon geothermal spa visit</li>
+    <li>Airport transfers and private transport</li>
+  </ul>
+</div>
+
+                    <button class="booknow">Book Now</button>                
+                </div>
+            </div>
+                </div>
+            </div>
+    <div class="booking-form" id="bookingForm">
+  <h3>Book Your Trip</h3>
+   <form id="bookingFormElement">
+
+  <label for="Fullname">Full Name</label>
+  <input type="text" id="Fullname" placeholder="Enter your full name" required>
+  <small class="error" id="nameError"></small>
+
+  <label for="email-n">Email Address</label>
+  <input type="email" id="email-n" placeholder="Enter your email" required>
+  <small class="error" id="emailError"></small>
+
+  <label for="phone">Phone Number</label>
+  <input type="tel" id="phone-num" placeholder="Enter your phone number" required>
+  <small class="error" id="phoneError"></small>
+
+  <label for="travelDates">Travel Dates</label>
+  <input type="text" id="travelDates" placeholder="e.g., June 15 - June 22" required>
+  <small class="error" id="dateError"></small>
+
+  <label for="numTravelers">Number of Travelers</label>
+  <input type="number" id="numTravelers" min="1" placeholder="Enter number of travelers" required>
+  <small class="error" id="travelerError"></small>
+
+   <label for="travel location">Location</label>
+  <input type="text" id="travellocation" placeholder="Enter the Travel location" required>
+  <small class="error" id="locationError"></small>
+
+  <button type="submit" id="confirmBooking">Confirm Booking</button>
+  <button type="button" id="closeForm">Close</button>
+</div>
+</form>
+
+   <div class="DESNIATION" id="scroll">Register Now </div>
+   <div id="overlay"></div>
+
+ <div class="contact-form">
+  <h2>Send Your Message</h2>
+  <p>Don’t Hesitate to Contact Us</p>
+
+  <form id="contact-form">
+    <div class="form-group">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" />
+      <span class="error-message" id="name-error"></span>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Phone Number" />
+      <span class="error-message" id="phone-error"></span>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Email Address" />
+      <span class="error-message" id="email-error"></span>
+  
+    </div>
+
+    <div class="form-group">
+      <button type="submit" id="form-group-btn">Send Message</button>
+    </div>
+
+    <div class="success-message" id="success-message"></div>
+
+  </form>
+</div>
+ <div id="scroll" class="load"></div>
+
+  
+   <script src="Validation.js"></script>
+   <script src="scrool.js"></script>
+   <script src="booking.js"></script>
+     <!-- ✅ Load your script LAST -->
+  <script src="email.js"></script>
+
+
+ 
+
+ <footer class="footer">
+  
+
+  <div class="footer-bottom">
+    &copy; 2025 Tamil Traveler. All rights reserved. | Designed with ❤️ for travelers by travelers.
+  </div>
+</footer>
+
+     
+    </body>
+    
+</html>

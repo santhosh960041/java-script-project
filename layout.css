@@ -1,0 +1,464 @@
+
+
+/* Hero section styling */
+#hero {
+  background: linear-gradient(135deg, black,white);
+  color: white;
+  padding: 7px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: sticky;   
+  top: 0;
+  width: 100%;
+  z-index: 9999;      
+
+}
+/* Logo styling */
+#hero .logo {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  user-select: none;
+}
+
+/* Nav styling */
+ul.nav {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+/* Nav links */
+ul.nav li.nav-item a.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+/* Active nav link */
+ul.nav li.nav-item a.nav-link.active,
+ul.nav li.nav-item a.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+
+
+/* Contact button styling */
+#nav-btn {
+  background-color: #ff6b6b;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+#nav-btn:hover {
+  background-color: #ff4a4a;
+}
+
+/* Responsive: stack nav and button vertically on small screens */
+@media (max-width: 720px) {
+  #hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  ul.nav {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  ul.nav li.nav-item a.nav-link {
+    display: block;
+    width: 100%;
+    padding: 10px 15px;
+  }
+
+  #nav-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+/* Background section */
+.background-element {
+  position: relative;
+  color: white;
+  overflow: hidden;
+   width: 100%;
+  height: 100%;
+}
+
+.background-element::before {
+  content: "";
+  position: absolute;
+   width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-size: cover;
+  background-position: center;
+  animation: slideshow 25s infinite;
+  z-index: 0;
+  opacity: 0,5;
+}
+.text-wrapper {
+  display: flex;
+  color: black;
+  position: relative;
+  flex-direction: column;
+  gap:2rem;
+  z-index: 1;
+  padding: 100px;
+  margin-top: 100px;
+}
+.body-text {
+  text-transform: uppercase;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.body-text1 {
+  text-transform: uppercase;
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+
+/* Animation for 5 images */
+@keyframes slideshow {
+  0%    { background-image: url("bodyimg1.jpg"); }
+  25%   { background-image: url("bodyimg2.jpg"); }
+  50%   { background-image: url("bodyimg3.jpg"); }
+  75%   { background-image: url("bodyimg4.jpg"); }
+  100%   { background-image: url("bodyimg1.jpg"); }
+
+
+}
+
+
+
+
+
+/* Main button inside background */
+#main-button {
+  height: 60px;
+  width: 250px;
+  border-radius: 50px;
+  background-color: white;
+  border: none;
+  color: black;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+#main-button:hover {
+  background-color: yellow;
+}
+
+/* About us section */
+.aboutus {
+  margin: 3rem auto 1rem;
+  max-width: 1200px;
+  text-align: center;
+}
+
+.aboutus h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+  color: #333;
+}
+
+.aboutus h1 {
+  font-size: 3rem;
+  margin-top: 0;
+}
+
+/* Main about container with image & text */
+.main {
+  display: flex;
+  width:70%;
+  margin: 2rem auto;
+  gap: 2rem;
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  background: url("about.jpg") center/cover no-repeat;
+  min-height: 600px;
+}
+
+/* Text box on the right */
+.right-box {
+  background-color: rgba(0,0,0,0.8);
+  color: white;
+  padding: 40px;
+  width: 400px;
+  border-radius: 0 40px 40px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.right-box img {
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 20px;
+}
+
+/* Destination & package titles */
+.DESNIATION {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 3rem 0 1rem;
+  font-weight: 700;
+  color: #222;
+}
+/* Container for cards */
+.desniation-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 80px;
+  padding: 0 20px 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card styling */
+.card {
+  background-color: #000;
+  color: #fff;
+  width: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Image styling */
+.card img {
+  width: 100%;
+  height: 200px; /* moderate image height */
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(255, 255, 255, 0.3);
+}
+
+
+
+/* Title */
+.card h2 {
+  margin: 10px 16px 8px;
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-align: center;
+  text-transform: capitalize;
+  flex-shrink: 0;
+}
+
+/* Description text */
+.card p {
+  margin: 0 16px 16px;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 5; /* limit to 5 lines */
+  -webkit-box-orient: vertical;
+  flex-grow: 1;
+}
+
+
+
+/* Book now button */
+.booknow {
+  align-self: center;
+  margin: 1rem 0 1.5rem;
+  margin-top: auto;
+  background-color: yellow;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 25px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.booknow:hover {
+  background-color: #d4b800;
+}
+
+/* Booking form hidden by default */
+.booking-form {
+  display: none;
+  width: 70%;
+  margin: 3rem auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Contact form */
+.contact-form {
+  width:70%;
+  margin: 3rem auto 5rem;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  min-height: 700px;
+}
+
+.contact-form h2 {
+  margin-bottom: 15px;
+  color: #222;
+  font-size: 2rem;
+}
+
+.contact-form p {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.form-group {
+  margin-bottom: 35px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#form-group-btn {
+  background-color: #007BFF;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  padding: 12px;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+#form-group-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive media queries */
+@media (max-width: 1024px) {
+  .main {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .right-box {
+    width: 100%;
+    border-radius: 0 0 40px 40px;
+  }
+
+  .background-element {
+    padding-left: 3vw;
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .background-element {
+    height: auto;
+    padding: 3rem 3vw;
+    justify-content: center;
+  }
+
+  .text-wrapper {
+    max-width: 100%;
+    padding: 0;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  #main-button {
+    width: 100%;
+  }
+
+  .desniation-container {
+    gap: 20px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  section > button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .body-text {
+    font-size: 1.8rem;
+  }
+  .body-text1 {
+    font-size: 2.4rem;
+  }
+}
+.error-message {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+  display: block;
+}
+

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>United States Travel Packages</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: url("uspageimg1.jpg");
+      color: #333;
+      line-height: 1.6;
+    }
+    nav {
+      margin-bottom: 20px;
+      font-size: 0.9em;
+    }
+    nav a {
+      color: #3498db;
+      text-decoration: none;
+      margin-right: 6px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    nav span {
+      margin-right: 6px;
+      color: #555;
+    }
+    h1 {
+      color: black;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 8px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin-top: 30px;
+      color: #34495e;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+    }
+    p, ul, ol {
+      margin-bottom: 15px;
+    }
+    ul, ol {
+      padding-left: 20px;
+    }
+    .package {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .package h3 {
+      margin-top: 0;
+      color: #c0392b;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 25px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      object-fit: cover;
+      height: 180px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a> &gt; 
+    <span>United States</span>
+  </nav>
+
+  <h1>United States</h1>
+
+  <p>
+    The United States is a vast and diverse country filled with iconic landmarks, vibrant cities, and breathtaking natural wonders. From the skyscrapers of New York City to the majestic Grand Canyon, there’s something for every traveler.
+  </p>
+
+  <p>
+    Experience world-famous theme parks, historic sites, scenic road trips, and a rich mix of cultures that define the American spirit.
+  </p>
+
+  <!-- Image gallery -->
+  <div class="gallery" aria-label="United States travel photos">
+    <img src="uspageimg1.jpg" alt="Statue of Liberty in New York" />
+    <img src="uspageimg2.jpg" alt="Grand Canyon" />
+    <img src="uspageimg3.jpg" alt="Golden Gate Bridge in San Francisco" />
+    <img src="uspageimg4.jpg" alt="Las Vegas Strip at night" />
+    <img src="uspageimg5.jpg" alt="Walt Disney World Florida" />
+    <img src="uspageimg6.jpg" alt="Chicago skyline by the lake" />
+  </div>
+
+  <h2>Highlights:</h2>
+  <p>
+    Discover the energy of New York, the beauty of national parks like Yellowstone, and the excitement of theme parks in Orlando. Enjoy live music in Nashville, explore tech hubs in California, or relax on the beaches of Hawaii.
+  </p>
+
+  <h2>🧳 Sample Travel Packages to the U.S.</h2>
+
+  <!-- Filter UI -->
+  <div style="margin-bottom: 20px;">
+    <label>Min Price (₹): <input type="number" id="minPrice" oninput="filterByCost()"></label>
+    <label style="margin-left: 20px;">Max Price (₹): <input type="number" id="maxPrice" oninput="filterByCost()"></label>
+  </div>
+
+  <!-- Packages with cost data -->
+  <div class="package" data-min="160000" data-max="200000">
+    <h3>1. All-American Cities Tour</h3>
+    <p><strong>Duration:</strong> 10 Days / 9 Nights</p>
+    <p><strong>Destinations:</strong> New York – Washington D.C. – Chicago – San Francisco</p>
+    <p><strong>Includes:</strong> Flights, city tours, hotel stays, internal transfers</p>
+    <p><strong>Estimated Cost:</strong> ₹1,60,000 – ₹2,00,000 per person</p>
+  </div>
+
+  <div class="package" data-min="130000" data-max="175000">
+    <h3>2. Western Wonders Road Trip</h3>
+    <p><strong>Duration:</strong> 8 Days / 7 Nights</p>
+    <p><strong>Destinations:</strong> Las Vegas – Grand Canyon – Los Angeles – San Diego</p>
+    <p><strong>Includes:</strong> Rental car, hotel stays, national park entry, guided tours</p>
+    <p><strong>Estimated Cost:</strong> ₹1,30,000 – ₹1,75,000 per person</p>
+  </div>
+
+  <div class="package" data-min="120000" data-max="150000">
+    <h3>3. Family Fun Adventure</h3>
+    <p><strong>Duration:</strong> 7 Days / 6 Nights</p>
+    <p><strong>Destinations:</strong> Orlando – Miami – Key West</p>
+    <p><strong>Includes:</strong> Theme park tickets, beach resort stays, meals, transfers</p>
+    <p><strong>Estimated Cost:</strong> ₹1,20,000 – ₹1,50,000 per person</p>
+  </div>
+
+  <!-- Filter Function -->
+  <script>
+    function filterByCost() {
+      const minPrice = parseInt(document.getElementById('minPrice').value) || 0;
+      const maxPrice = parseInt(document.getElementById('maxPrice').value) || Infinity;
+
+      const packages = document.querySelectorAll('.package');
+
+      packages.forEach(pkg => {
+        const pkgMin = parseInt(pkg.getAttribute('data-min'));
+        const pkgMax = parseInt(pkg.getAttribute('data-max'));
+
+        if (pkgMax >= minPrice && pkgMin <= maxPrice) {
+          pkg.style.display = '';
+        } else {
+          pkg.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+  <a href="index.html" style="padding: 10px 20px; background-color: #3498db; color: white; border-radius: 5px; text-decoration: none;">Back</a>
+
+</body>
+</html>

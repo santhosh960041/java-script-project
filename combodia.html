@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cambodia Travel Packages</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: url("bodyimg2.jpg");
+      color: #333;
+      line-height: 1.6;
+    }
+    nav {
+      margin-bottom: 20px;
+      font-size: 0.9em;
+    }
+    nav a {
+      color: #3498db;
+      text-decoration: none;
+      margin-right: 6px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    nav span {
+      margin-right: 6px;
+      color: #555;
+    }
+    h1 {
+      color: black;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 8px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin-top: 30px;
+      color: #34495e;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+    }
+    p, ul, ol {
+      margin-bottom: 15px;
+    }
+    ul, ol {
+      padding-left: 20px;
+    }
+    .package {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .package h3 {
+      margin-top: 0;
+      color: #c0392b;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 25px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      object-fit: cover;
+      height: 180px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a> &gt; 
+    <span>Cambodia</span>
+  </nav>
+
+  <h1>Cambodia</h1>
+
+  <p>
+    Cambodia is a land of ancient wonders and natural beauty. Home to the iconic Angkor Wat, vibrant markets, serene countryside, and welcoming locals, it offers travelers a deep cultural and spiritual experience.
+  </p>
+
+  <p>
+    Explore historic temples, cruise along the Mekong River, enjoy Khmer cuisine, and discover floating villages and hidden jungle ruins.
+  </p>
+
+  <!-- Image gallery -->
+  <div class="gallery" aria-label="Cambodia travel photos">
+    <img src="cambodiapageimg1.jpg" alt="Angkor Wat at sunrise" />
+    <img src="cambodiapageimg2.jpg" alt="Bayon Temple faces in Siem Reap" />
+    <img src="cambodiapageimg3.jpg" alt="Floating village on Tonlé Sap Lake" />
+    <img src="cambodiapageimg4.jpg" alt="Traditional Khmer dancers" />
+    <img src="cambodiapageimg5.jpg" alt="Phnom Penh Royal Palace" />
+    <img src="cambodiapageimg6.jpg" alt="Tropical beaches in Sihanoukville" />
+  </div>
+
+  <h2>Highlights:</h2>
+  <p>
+    Discover the majestic temples of Angkor, explore bustling markets in Phnom Penh, and relax on the beaches of Koh Rong.<h2>🧳 Sample Travel Packages to Cambodia</h2>
+<h2>🌏 Cambodia Travel Packages</h2>
+
+  <!-- Cost Filter -->
+  <div style="margin-bottom: 20px;">
+    <label>Min Price (₹): <input type="number" id="minPrice" oninput="filterByCost()"></label>
+    <label style="margin-left: 20px;">Max Price (₹): <input type="number" id="maxPrice" oninput="filterByCost()"></label>
+  </div>
+
+  <!-- Tour Packages -->
+  <div class="package" data-min="45000" data-max="65000">
+    <h3>1. Wonders of Angkor Tour</h3>
+    <p><strong>Duration:</strong> 5 Days / 4 Nights</p>
+    <p><strong>Destinations:</strong> Siem Reap – Angkor Wat – Ta Prohm – Bayon</p>
+    <p><strong>Includes:</strong> Guided temple tours, hotel stays, entry passes, meals</p>
+    <p><strong>Estimated Cost:</strong> ₹45,000 – ₹65,000 per person</p>
+  </div>
+
+  <div class="package" data-min="60000" data-max="85000">
+    <h3>2. Cambodian Cultural Discovery</h3>
+    <p><strong>Duration:</strong> 7 Days / 6 Nights</p>
+    <p><strong>Destinations:</strong> Phnom Penh – Battambang – Siem Reap</p>
+    <p><strong>Includes:</strong> City tours, cultural shows, boat trips, museum visits</p>
+    <p><strong>Estimated Cost:</strong> ₹60,000 – ₹85,000 per person</p>
+  </div>
+
+  <div class="package" data-min="55000" data-max="75000">
+    <h3>3. Coastal Cambodia Retreat</h3>
+    <p><strong>Duration:</strong> 6 Days / 5 Nights</p>
+    <p><strong>Destinations:</strong> Sihanoukville – Koh Rong – Kampot</p>
+    <p><strong>Includes:</strong> Beach resorts, island hopping, seafood dinners</p>
+    <p><strong>Estimated Cost:</strong> ₹55,000 – ₹75,000 per person</p>
+  </div>
+
+  <!-- JavaScript Filtering -->
+  <script>
+    function filterByCost() {
+      const minPrice = parseInt(document.getElementById('minPrice').value) || 0;
+      const maxPrice = parseInt(document.getElementById('maxPrice').value) || Infinity;
+
+      const packages = document.querySelectorAll('.package');
+
+      packages.forEach(pkg => {
+        const pkgMin = parseInt(pkg.getAttribute('data-min'));
+        const pkgMax = parseInt(pkg.getAttribute('data-max'));
+
+        if (pkgMax >= minPrice && pkgMin <= maxPrice) {
+          pkg.style.display = '';
+        } else {
+          pkg.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+
+
+  <a href="index.html" style="padding: 10px 20px; background-color: #3498db; color: white; border-radius: 5px; text-decoration: none;">Back</a>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Italy Travel Packages</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: url("italypageimg1.jpg");
+      color: #333;
+      line-height: 1.6;
+    }
+    nav {
+      margin-bottom: 20px;
+      font-size: 0.9em;
+    }
+    nav a {
+      color: #3498db;
+      text-decoration: none;
+      margin-right: 6px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    nav span {
+      margin-right: 6px;
+      color: #555;
+    }
+    h1 {
+      color: black;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 8px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin-top: 30px;
+      color: #34495e;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+    }
+    p, ul, ol {
+      margin-bottom: 15px;
+    }
+    ul, ol {
+      padding-left: 20px;
+    }
+    .package {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .package h3 {
+      margin-top: 0;
+      color: #c0392b;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 25px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      object-fit: cover;
+      height: 180px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a> &gt; 
+    <span>Italy</span>
+  </nav>
+
+  <h1>Italy</h1>
+
+  <p>
+    Italy is a dream destination for travelers, renowned for its timeless art, romantic cities, stunning landscapes, and culinary excellence. From the canals of Venice to the ruins of Rome and the rolling hills of Tuscany, every corner of Italy tells a story.
+  </p>
+
+  <p>
+    Discover Renaissance masterpieces, indulge in authentic pizza and pasta, and wander through charming villages and world-famous landmarks.
+  </p>
+
+  <!-- Image gallery -->
+  <div class="gallery" aria-label="Italy travel photos">
+    <img src="italypageimg1.jpg" alt="Colosseum in Rome" />
+    <img src="italypageimg2.jpg" alt="Venetian canal view" />
+    <img src="italypageimg3.jpg" alt="Leaning Tower of Pisa" />
+    <img src="italypageimg4.jpg" alt="Florence Duomo" />
+    <img src="italypageimg5.jpg" alt="Tuscany countryside" />
+    <img src="italypageimg6.jpg" alt="Amalfi Coast scenery" />
+  </div>
+
+  <h2>Highlights:</h2>
+  <p>
+    Italy captivates with historic treasures like the Colosseum and Vatican, artistic marvels of Florence, and romantic escapes in Venice. Relish fine wines, gelato, and fresh pasta while exploring vibrant street life and peaceful coastal towns.
+  </p>
+
+  <h2>🧳 Sample Travel Packages to Italy</h2>
+
+  <!-- Filter UI -->
+  <div style="margin-bottom: 20px;">
+    <label>Min Price (₹): <input type="number" id="minPrice" oninput="filterByCost()"></label>
+    <label style="margin-left: 20px;">Max Price (₹): <input type="number" id="maxPrice" oninput="filterByCost()"></label>
+  </div>
+
+  <!-- Packages -->
+  <div class="package" data-min="120000" data-max="150000">
+    <h3>1. Essence of Italy Tour</h3>
+    <p><strong>Duration:</strong> 10 Days / 9 Nights</p>
+    <p><strong>Destinations:</strong> Rome – Florence – Venice – Milan</p>
+    <p><strong>Includes:</strong> Guided tours, museum passes, hotel stays, transfers, meals</p>
+    <p><strong>Estimated Cost:</strong> ₹1,20,000 – ₹1,50,000 per person</p>
+  </div>
+
+  <div class="package" data-min="95000" data-max="125000">
+    <h3>2. Italian Culinary Journey</h3>
+    <p><strong>Duration:</strong> 7 Days / 6 Nights</p>
+    <p><strong>Destinations:</strong> Naples – Tuscany – Bologna</p>
+    <p><strong>Includes:</strong> Cooking classes, wine tastings, farm stays, gourmet meals</p>
+    <p><strong>Estimated Cost:</strong> ₹95,000 – ₹1,25,000 per person</p>
+  </div>
+
+  <div class="package" data-min="85000" data-max="115000">
+    <h3>3. Coastal Italy Escape</h3>
+    <p><strong>Duration:</strong> 8 Days / 7 Nights</p>
+    <p><strong>Destinations:</strong> Amalfi Coast – Cinque Terre – Sicily</p>
+    <p><strong>Includes:</strong> Beachside stays, boat tours, local guides, transfers</p>
+    <p><strong>Estimated Cost:</strong> ₹85,000 – ₹1,15,000 per person</p>
+  </div>
+
+  <!-- Filter Script -->
+  <script>
+    function filterByCost() {
+      const minPrice = parseInt(document.getElementById('minPrice').value) || 0;
+      const maxPrice = parseInt(document.getElementById('maxPrice').value) || Infinity;
+
+      const packages = document.querySelectorAll('.package');
+
+      packages.forEach(pkg => {
+        const pkgMin = parseInt(pkg.getAttribute('data-min'));
+        const pkgMax = parseInt(pkg.getAttribute('data-max'));
+
+        if (pkgMax >= minPrice && pkgMin <= maxPrice) {
+          pkg.style.display = '';
+        } else {
+          pkg.style.display = 'none';
+        }
+      });
+    }
+  </script>
+  <a href="index.html" style="padding: 10px 20px; background-color: #3498db; color: white; border-radius: 5px; text-decoration: none;">Back</a>
+
+</body>
+</html>

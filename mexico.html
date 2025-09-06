@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mexico Travel Packages</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+     
+      padding: 0 20px;
+      background: url("mexicopageimg1.jpg");
+      color: black;
+      line-height: 1.6;
+    }
+    .main{
+       max-width: 1000px;
+        margin: 40px auto;
+    }
+    nav {
+      margin-bottom: 20px;
+      font-size: 0.9em;
+      font-size: 20px;
+    }
+    nav a {
+      color:black;
+      text-decoration: none;
+      margin-right: 6px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    nav span {
+      margin-right: 6px;
+      color: #555;
+    }
+    h1 {
+      color: black;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 8px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin-top: 30px;
+      color:black;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+    }
+    p, ul, ol {
+      margin-bottom: 15px;
+    }
+    ul, ol {
+      padding-left: 20px;
+    }
+    .package {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .package h3 {
+      margin-top: 0;
+      color: #c0392b;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 25px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      object-fit: cover;
+      height: 180px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    /* Footer Base */
+.footer {
+  background-color: #111;
+  color: #ccc;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  font-size: 23px;
+  color: #888;
+  margin-top: 30px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+  </style>
+</head>
+<body>
+     <div class="main">
+  <nav>
+    <a href="index.html">Home</a> &gt;
+       <a href="">destination</a> &gt;
+    <span>Mexico</span>
+  </nav>
+
+  <h1>Mexico</h1>
+
+  <p>
+    Mexico offers a colorful blend of ancient civilizations, stunning beaches, lively cities, and rich traditions. From Mayan ruins to mariachi music, every journey to Mexico is a feast for the senses.
+  </p>
+
+  <p>
+    Enjoy vibrant street food, tropical coastlines, colonial architecture, and warm hospitality as you explore the country's diverse culture and natural beauty.
+  </p>
+
+  <!-- Image gallery -->
+  <div class="gallery" aria-label="Mexico travel photos">
+    <img src="mexicopageimg1.jpg" alt="Chichen Itza in Yucatán" />
+    <img src="mexicopageimg2.jpg" alt="Cabo San Lucas coastline" />
+    <img src="mexicopageimg3.jpg" alt="Colorful streets of Guanajuato" />
+    <img src="mexicopageimg4.jpg" alt="Tulum beach and ruins" />
+    <img src="mexicopageimg5.jpg" alt="Mexico City Zócalo" />
+    <img src="mexicopageimg6.jpg" alt="Day of the Dead celebration" />
+  </div>
+
+  <h2>Highlights:</h2>
+  <p>
+    Discover world-famous archaeological sites like Chichen Itza and Teotihuacan, dive into turquoise waters in Cancún, and savor tacos, tamales, and tequila in the heart of Mexico’s culinary scene.
+  </p>
+<h2>🧳 Sample Travel Packages to Mexico</h2>
+
+<div style="margin-bottom: 20px;">
+  <label>Min Price (₹): <input type="number" id="minPrice" oninput="filterByCost()" /></label>
+  <label style="margin-left: 10px;">Max Price (₹): <input type="number" id="maxPrice" oninput="filterByCost()" /></label>
+</div>
+
+<div class="package" data-min="90000" data-max="120000">
+  <h3>1. Cultural Mexico Explorer</h3>
+  <p><strong>Duration:</strong> 8 Days / 7 Nights</p>
+  <p><strong>Destinations:</strong> Mexico City – Teotihuacan – Puebla – Oaxaca</p>
+  <p><strong>Includes:</strong> Historical tours, museum entries, hotel stays, transfers</p>
+  <p><strong>Estimated Cost:</strong> ₹90,000 – ₹1,20,000 per person</p>
+</div>
+
+<div class="package" data-min="85000" data-max="110000">
+  <h3>2. Riviera Maya Beach Escape</h3>
+  <p><strong>Duration:</strong> 6 Days / 5 Nights</p>
+  <p><strong>Destinations:</strong> Cancún – Tulum – Playa del Carmen</p>
+  <p><strong>Includes:</strong> Beach resorts, water sports, Mayan ruins, meals</p>
+  <p><strong>Estimated Cost:</strong> ₹85,000 – ₹1,10,000 per person</p>
+</div>
+
+<div class="package" data-min="80000" data-max="105000">
+  <h3>3. Adventure in Yucatán</h3>
+  <p><strong>Duration:</strong> 7 Days / 6 Nights</p>
+  <p><strong>Destinations:</strong> Mérida – Chichen Itza – Cenotes – Valladolid</p>
+  <p><strong>Includes:</strong> Adventure tours, local stays, guided excursions</p>
+  <p><strong>Estimated Cost:</strong> ₹80,000 – ₹1,05,000 per person</p>
+</div>
+
+<script>
+function filterByCost() {
+  const minPrice = parseInt(document.getElementById('minPrice').value) || 0;
+  const maxPrice = parseInt(document.getElementById('maxPrice').value) || Infinity;
+
+  const packages = document.querySelectorAll('.package');
+
+  packages.forEach(pkg => {
+    const pkgMin = parseInt(pkg.getAttribute('data-min'));
+    const pkgMax = parseInt(pkg.getAttribute('data-max'));
+
+    if (pkgMax >= minPrice && pkgMin <= maxPrice) {
+      pkg.style.display = '';
+    } else {
+      pkg.style.display = 'none';
+    }
+  });
+}
+</script>
+
+</script>
+
+  <a href="index.html" style="padding: 10px 20px; background-color: #3498db; color: white; border-radius: 5px; text-decoration: none;">Back</a>
+ </div>
+  <footer class="footer">
+  
+
+  <div class="footer-bottom">
+    &copy; 2025 Tamil Traveler. All rights reserved. | Designed with ❤️ for travelers by travelers.
+  </div>
+</footer>
+</body>
+</html>

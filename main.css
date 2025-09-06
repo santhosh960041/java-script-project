@@ -1,0 +1,235 @@
+body {
+  margin: 0;
+  padding-top: 60px; /* To offset fixed header */
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+section {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.logo {
+  margin-left: 20px;
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
+  position: relative; /* Not fixed */
+}
+
+nav {
+  margin-left: auto; /* Push nav to right */
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 0;
+  text-transform: uppercase;
+  position: relative; /* Not fixed */
+}
+
+
+
+
+/* ✅ Responsive – Mobile */
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+    height: auto;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .logo {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  button {
+    margin-left: 40px;
+    width: 50%;
+  }
+}
+
+      
+     
+      
+      .body-text{
+        text-transform: uppercase;
+        font-size: 2.5rem;
+        font-weight: bold;
+      }
+       .body-text1{
+      
+        text-transform: uppercase;
+        font-size: 3.5rem;
+        font-weight:800 ;
+      }
+      #main-button{
+        height:60px;
+        width: 250px;
+        border-radius: 50px;
+        background-color: white;
+        color:black; 
+      }
+      #main-button:hover{
+      background-color: yellow;
+      color: black;
+      }
+
+.aboutus{
+    margin-left: 30px;
+        font-size :30px;
+        margin-left: 650px;
+        margin-top: 20px;
+        overflow: hidden;
+         background-size: cover;
+}
+ .main{
+         background-image: url("about.jpg");
+      background-size: cover;
+      background-position: center;
+      width: 900px;
+      height: 600px;
+      margin-left: 50px;
+      border-radius:40px;
+ }
+ .right-box {
+  background-color: black;
+  color: white;
+  padding: 40px;
+  margin-left: 950px;   
+  width: 400px;  
+  height:530px;  
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius:40px;
+}
+.right-box img{
+  width: 350px;
+  height: 300px;
+  padding: 30px;
+}
+.DESNIATION{
+ margin-left: 30px;
+        font-size :30px;
+        margin-left: 650px;
+        margin-top: 20px;
+
+}
+.desniation-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+  justify-items: center;
+
+}
+
+.card {
+  background-color: black;
+  color: white;
+  width: 400px;
+  border-radius: 10px;
+  overflow: hidden;
+  
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 20px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.card h2{
+  color: white;
+  margin-left: 150px;
+}
+.booknow{
+      display: block;
+  color:black;
+  background-color: yellow;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin: 20px auto;
+  font-weight: bold;     
+}
+.booking-form {
+  display: none;
+}
+  
+       .contact-form {
+        margin-top: 20px;
+      max-width: 500px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .contact-form h2 {
+      margin-bottom: 15px;
+    }
+
+    .contact-form p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    #form-group-btn {
+      background-color: #007BFF;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 16px;
+      padding: 12px;
+      margin-left: 0px;
+      border: none;
+      transition: background-color 0.3s ease;
+    }
+
+    #form-group-btn:hover {
+      background-color: #0056b3;
+    }
+    

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      emailjs.init("XrcXJccFn6ZepiFrt"); // Replace this
+      console.log("Initialized with key.");
+    });
+  </script>
+</head>
+<body>
+  <form id="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <input type="text" name="message" placeholder="Your Message" required />
+    <button type="submit">Send</button>
+  </form>
+
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      emailjs.sendForm("service_zlr59tw", "template_oibdtls", this)
+        .then(() => {
+          alert("Message sent!");
+        }, (err) => {
+          console.error(err);
+          alert("Send failed.");
+        });
+    });
+  </script>
+</body>
+</html>
